@@ -52,7 +52,21 @@ site/
 └── package.json
 ```
 
-## Building for Production
+## Deployment
+
+### Cloudflare Pages
+
+This site is configured for static export and ready to deploy on Cloudflare Pages:
+
+1. Go to Cloudflare Dashboard → **Workers & Pages** → **Create Application** → **Pages**
+2. Connect to Git and select this repository
+3. Configure build settings:
+   - **Build command**: `npm run build`
+   - **Build output directory**: `out`
+   - **Deploy command**: (leave blank)
+4. Deploy!
+
+### Building for Production Locally
 
 ```bash
 npm run build
